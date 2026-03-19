@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SiddhiDivine — Complete Marketing Plan 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9963A;
+    --gold-light: #E8C575;
+    --gold-pale: #F5E8C8;
+    --deep: #1A0F00;
+    --dark: #2C1A00;
+    --mid: #6B4B1A;
+    --cream: #FAF6EE;
+    --white: #FFFDF8;
+    --maroon: #7B1B1B;
+    --green: #1A4A2E;
+    --pkg1: #8B3A3A;
+    --pkg2: #1A3A5C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--deep);
+    overflow-x: hidden;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(135deg, var(--deep) 0%, #3A2000 50%, var(--dark) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(201,150,58,0.18) 0%, transparent 70%);
+  }
+
+  .mandala-bg {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    opacity: 0.06;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: spin 60s linear infinite;
+  }
+
+  @keyframes spin { to { transform: translate(-50%,-50%) rotate(360deg); } }
+
+  .hero-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    color: var(--deep);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 20px;
+    border-radius: 30px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 8vw, 86px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 8px;
+    animation: fadeUp 1s ease 0.1s both;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(90deg, var(--gold-light), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 3vw, 26px);
+    color: rgba(255,255,255,0.65);
+    font-style: italic;
+    margin-bottom: 36px;
+    animation: fadeUp 1s ease 0.2s both;
+  }
+
+  .hero-desc {
+    max-width: 680px;
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+    margin-bottom: 48px;
+    animation: fadeUp 1s ease 0.3s both;
+  }
+
+  .hero-packages {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: fadeUp 1s ease 0.4s both;
+  }
+
+  .hero-pkg-btn {
+    padding: 16px 36px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .hero-pkg-btn.pkg1 {
+    background: linear-gradient(135deg, #8B3A3A, #B04A4A);
+    color: #fff;
+    box-shadow: 0 8px 30px rgba(139,58,58,0.4);
+  }
+
+  .hero-pkg-btn.pkg2 {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--deep);
+    box-shadow: 0 8px 30px rgba(201,150,58,0.4);
+  }
+
+  .hero-pkg-btn:hover { transform: translateY(-3px); filter: brightness(1.1); }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.3);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+
+  /* ─── SECTION COMMON ─── */
+  section { padding: 80px 24px; }
+
+  .container { max-width: 1100px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--deep);
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    font-size: 15px;
+    color: var(--mid);
+    line-height: 1.8;
+    max-width: 640px;
+    margin-bottom: 52px;
+  }
+
+  /* ─── BRAND OVERVIEW ─── */
+  .brand-overview {
+    background: var(--white);
+  }
+
+  .brand-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 24px;
+    margin-top: 8px;
+  }
+
+  .brand-card {
+    background: var(--cream);
+    border: 1.5px solid var(--gold-pale);
+    border-radius: 16px;
+    padding: 28px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .brand-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  }
+
+  .brand-card-icon { font-size: 28px; margin-bottom: 14px; }
+
+  .brand-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 8px;
+  }
+
+  .brand-card p { font-size: 13.5px; color: var(--mid); line-height: 1.7; }
+
+  /* ─── STRATEGY OVERVIEW ─── */
+  .strategy {
+    background: var(--deep);
+    color: var(--white);
+  }
+
+  .strategy .section-title { color: var(--white); }
+  .strategy .section-desc { color: rgba(255,255,255,0.6); }
+
+  .funnel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-top: 8px;
+  }
+
+  .funnel-step {
+    width: 100%;
+    max-width: 640px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,150,58,0.2);
+    border-radius: 12px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    transition: background 0.3s;
+    margin-bottom: 8px;
+  }
+
+  .funnel-step:hover { background: rgba(201,150,58,0.08); }
+
+  .funnel-num {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--deep);
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .funnel-step h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold-light);
+    margin-bottom: 4px;
+  }
+
+  .funnel-step p { font-size: 13.5px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+  .funnel-arrow {
+    font-size: 20px;
+    color: var(--gold);
+    margin: 2px 0;
+    text-align: center;
+    width: 100%;
+    max-width: 640px;
+  }
+
+  /* ─── PACKAGES ─── */
+  .packages { background: var(--cream); }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  @media(max-width:720px) { .packages-grid { grid-template-columns: 1fr; } }
+
+  .pkg-card {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    position: relative;
+  }
+
+  .pkg-header {
+    padding: 36px 32px 28px;
+    position: relative;
+  }
+
+  .pkg-card.silver .pkg-header { background: linear-gradient(135deg, #6B1B1B 0%, #A83030 100%); }
+  .pkg-card.gold .pkg-header { background: linear-gradient(135deg, #1A2C50 0%, #2A5080 100%); }
+
+  .pkg-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .pkg-card.gold .pkg-tag {
+    background: linear-gradient(90deg, rgba(201,150,58,0.4), rgba(232,197,117,0.3));
+    border-color: rgba(201,150,58,0.5);
+    color: var(--gold-light);
+  }
+
+  .pkg-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .pkg-price {
+    font-size: 44px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .pkg-price span { font-size: 18px; font-weight: 400; opacity: 0.7; }
+
+  .pkg-tagline {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    font-style: italic;
+    margin-top: 8px;
+  }
+
+  .pkg-body {
+    background: var(--white);
+    padding: 32px;
+  }
+
+  .pkg-section-title {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    margin-top: 24px;
+  }
+
+  .pkg-section-title:first-child { margin-top: 0; }
+
+  .pkg-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pkg-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13.5px;
+    color: #3A2800;
+    line-height: 1.5;
+  }
+
+  .pkg-list li .check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    margin-top: 1px;
+  }
+
+  .pkg-card.silver .pkg-list li .check { background: rgba(139,58,58,0.15); color: var(--pkg1); }
+  .pkg-card.gold .pkg-list li .check { background: rgba(26,58,92,0.12); color: var(--pkg2); }
+
+  .pkg-cta {
+    margin-top: 28px;
+    display: block;
+    text-align: center;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: none;
+  }
+
+  .pkg-card.silver .pkg-cta { background: linear-gradient(135deg, #8B3A3A, #B04A4A); color: #fff; box-shadow: 0 8px 24px rgba(139,58,58,0.3); }
+  .pkg-card.gold .pkg-cta { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: var(--deep); box-shadow: 0 8px 24px rgba(201,150,58,0.3); }
+  .pkg-cta:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+  .pkg-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--gold);
+    color: var(--deep);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+    border-radius: 20px;
+  }
+
+  /* ─── TIMELINE ─── */
+  .timeline-section { background: var(--white); }
+
+  .timeline {
+    position: relative;
+    padding-left: 40px;
+    border-left: 2px solid var(--gold-pale);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .tl-item {
+    position: relative;
+    padding-bottom: 36px;
+  }
+
+  .tl-dot {
+    position: absolute;
+    left: -49px;
+    top: 4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border: 3px solid var(--cream);
+    box-shadow: 0 0 0 2px var(--gold);
+  }
+
+  .tl-week {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+
+  .tl-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 8px;
+  }
+
+  .tl-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tl-tag {
+    background: var(--cream);
+    border: 1px solid var(--gold-pale);
+    color: var(--mid);
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+
+  /* ─── DELIVERABLES ─── */
+  .deliverables { background: var(--cream); }
+
+  .del-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+  }
+
+  .del-card {
+    background: var(--white);
+    border: 1.5px solid var(--gold-pale);
+    border-radius: 16px;
+    padding: 24px 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .del-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.08); }
+
+  .del-icon { font-size: 32px; margin-bottom: 12px; }
+
+  .del-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 6px;
+  }
+
+  .del-card p { font-size: 12.5px; color: var(--mid); line-height: 1.6; }
+
+  /* ─── KPI ─── */
+  .kpi-section {
+    background: linear-gradient(135deg, var(--deep) 0%, #3A2000 100%);
+    color: var(--white);
+  }
+
+  .kpi-section .section-title { color: var(--white); }
+  .kpi-section .section-desc { color: rgba(255,255,255,0.55); }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 20px;
+  }
+
+  .kpi-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,150,58,0.2);
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+  }
+
+  .kpi-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+  }
+
+  .kpi-label { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.5; }
+
+  /* ─── TOOLS ─── */
+  .tools-section { background: var(--white); }
+
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px,1fr));
+    gap: 14px;
+  }
+
+  .tool-chip {
+    background: var(--cream);
+    border: 1.5px solid var(--gold-pale);
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--deep);
+    transition: all 0.2s;
+  }
+
+  .tool-chip:hover { border-color: var(--gold); background: #FFF8EC; }
+
+  .tool-chip span { font-size: 20px; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--deep);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 36px 24px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  footer strong { color: var(--gold); }
+
+  /* ─── DIVIDER ─── */
+  .gold-divider {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    margin-bottom: 36px;
+    border-radius: 2px;
+  }
+
+  /* ─── COMPARE ─── */
+  .compare-section { background: var(--cream); }
+
+  .compare-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  }
+
+  .compare-table th {
+    padding: 18px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .compare-table th:first-child { background: var(--deep); color: rgba(255,255,255,0.5); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+  .compare-table th.col-silver { background: linear-gradient(135deg, #6B1B1B, #A83030); color: #fff; text-align: center; }
+  .compare-table th.col-gold { background: linear-gradient(135deg, #1A2C50, #2A5080); color: #fff; text-align: center; }
+
+  .compare-table td {
+    padding: 15px 20px;
+    font-size: 13.5px;
+    border-bottom: 1px solid var(--gold-pale);
+    background: var(--white);
+    vertical-align: middle;
+  }
+
+  .compare-table td:nth-child(2), .compare-table td:nth-child(3) {
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table tr:hover td { background: #FFF8EC; }
+
+  .yes { color: #2A7A2A; }
+  .no { color: #ccc; }
+  .partial { color: var(--gold); font-size: 14px; }
+
+  @media(max-width:600px) {
+    .compare-table { font-size: 12px; }
+    .compare-table th, .compare-table td { padding: 12px 10px; }
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(26,15,0,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,150,58,0.15);
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  @media(max-width:700px) {
+    .nav-links { display: none; }
+    .hero { padding-top: 90px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">✦ SiddhiDivine</a>
+  <ul class="nav-links">
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#kpi">KPIs</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="mandala-bg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#C9963A" stroke-width="0.4">
+    <circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="30"/>
+    <line x1="10" y1="100" x2="190" y2="100"/><line x1="100" y1="10" x2="100" y2="190"/>
+    <line x1="27" y1="27" x2="173" y2="173"/><line x1="173" y1="27" x2="27" y2="173"/>
+    <line x1="10" y1="63" x2="190" y2="137"/><line x1="63" y1="10" x2="137" y2="190"/>
+    <line x1="10" y1="137" x2="190" y2="63"/><line x1="137" y1="10" x2="63" y2="190"/>
+    <polygon points="100,15 185,57 185,143 100,185 15,143 15,57" opacity="0.5"/>
+    <polygon points="100,30 170,65 170,135 100,170 30,135 30,65" opacity="0.3"/>
+  </svg>
+
+  <div class="hero-badge">⚡ Complete Digital Marketing Plan 2025</div>
+  <h1>SiddhiDivine<br><span>Marketing Blueprint</span></h1>
+  <p class="hero-sub">Rudraksha · Crystals · Sacred Jewellery</p>
+  <p class="hero-desc">
+    Ek professional, result-oriented marketing strategy jo SiddhiDivine ko India ke top spiritual jewellery brands mein establish karegi — videos, influencers, Meta Ads, SEO, Google Ads, GMB aur zyada, sab ek jagah.
+  </p>
+  <div class="hero-packages">
+    <a href="#packages" class="hero-pkg-btn pkg1">Starter Pack → View Details</a>
+    <a href="#packages" class="hero-pkg-btn pkg2">Premium Pack ✦ → View Details</a>
+  </div>
+  <div class="scroll-hint">↓ &nbsp; scroll</div>
+</section>
+
+<!-- BRAND OVERVIEW -->
+<section class="brand-overview">
+  <div class="container">
+    <p class="section-label">Brand Intelligence</p>
+    <h2 class="section-title">Brand Ka Core</h2>
+    <div class="gold-divider"></div>
+    <div class="brand-grid">
+      <div class="brand-card">
+        <div class="brand-card-icon">🔮</div>
+        <h3>Category</h3>
+        <p>Spiritual Jewellery & Healing Products — Rudraksha, Crystals, Gemstones, Yantras, Malas, Karungali</p>
+      </div>
+      <div class="brand-card">
+        <div class="brand-card-icon">👥</div>
+        <h3>Target Audience</h3>
+        <p>18–45 age, spiritual seekers, astrology enthusiasts, gifting buyers, wellness-conscious Indians</p>
+      </div>
+      <div class="brand-card">
+        <div class="brand-card-icon">📍</div>
+        <h3>Platform</h3>
+        <p>Shopify-powered eCommerce — siddhidivine.in — pan-India delivery with premium packaging</p>
+      </div>
+      <div class="brand-card">
+        <div class="brand-card-icon">💰</div>
+        <h3>Price Point</h3>
+        <p>Mid-premium (₹679 – ₹3,000+) — value for quality; strong discount-to-MRP positioning</p>
+      </div>
+      <div class="brand-card">
+        <div class="brand-card-icon">🏆</div>
+        <h3>USP</h3>
+        <p>Authenticated, certified spiritual products with detailed benefits education — not just jewellery, it's energy</p>
+      </div>
+      <div class="brand-card">
+        <div class="brand-card-icon">📱</div>
+        <h3>Growth Opportunity</h3>
+        <p>India ka spiritual product market 2025 mein ₹40,000 Cr+ — massive untapped D2C digital potential</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY FUNNEL -->
+<section class="strategy" id="strategy">
+  <div class="container">
+    <p class="section-label">Marketing Approach</p>
+    <h2 class="section-title">3-Stage Growth Funnel</h2>
+    <div class="gold-divider" style="background:linear-gradient(90deg,#C9963A,#E8C575);"></div>
+    <p class="section-desc">Har rupee invested hoga ek systematic funnel mein — Awareness se Trust, Trust se Purchase, Purchase se Loyalty.</p>
+    <div class="funnel">
+      <div class="funnel-step">
+        <div class="funnel-num">1</div>
+        <div>
+          <h4>AWARENESS — Brand Dikhao</h4>
+          <p>Reels, Shorts, Influencer Collabs, Meta Ads (CPM/Reach) — Brand ko maximum logon tak pahunchao. Spiritual niche mein brand recognition build karo.</p>
+        </div>
+      </div>
+      <div class="funnel-arrow">▼</div>
+      <div class="funnel-step">
+        <div class="funnel-num">2</div>
+        <div>
+          <h4>CONSIDERATION — Trust Banao</h4>
+          <p>Educational content, testimonials, Google Reviews, GMB optimization, SEO blogs, retargeting ads — buyer ko convince karo ki SiddhiDivine best choice hai.</p>
+        </div>
+      </div>
+      <div class="funnel-arrow">▼</div>
+      <div class="funnel-step">
+        <div class="funnel-num">3</div>
+        <div>
+          <h4>CONVERSION — Sales Karo</h4>
+          <p>Meta Conversion Ads, Google Shopping, WhatsApp marketing, offer-based posts, cart abandonment campaigns — interested logon ko buyers banao.</p>
+        </div>
+      </div>
+      <div class="funnel-arrow">▼</div>
+      <div class="funnel-step">
+        <div class="funnel-num">4</div>
+        <div>
+          <h4>RETENTION — Repeat Buyers</h4>
+          <p>Email sequences, WhatsApp follow-ups, loyalty offers, festival campaigns, referral programs — ek buyer ko lifelong customer banao.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-section" id="timeline">
+  <div class="container">
+    <p class="section-label">Execution Plan</p>
+    <h2 class="section-title">Month 1 — Week-by-Week Plan</h2>
+    <div class="gold-divider"></div>
+    <p class="section-desc">Pehle mahine mein yeh systematic approach follow hogi — ek ek step carefully execute hoga.</p>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-week">Week 1</div>
+        <div class="tl-title">Foundation & Setup</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Brand audit</span>
+          <span class="tl-tag">Pixel setup</span>
+          <span class="tl-tag">GMB create</span>
+          <span class="tl-tag">Keyword research</span>
+          <span class="tl-tag">Content calendar</span>
+          <span class="tl-tag">Influencer shortlist</span>
+          <span class="tl-tag">Analytics setup</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-week">Week 2</div>
+        <div class="tl-title">Content Creation Begins</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Video shooting/editing</span>
+          <span class="tl-tag">Post designs</span>
+          <span class="tl-tag">Ad creatives</span>
+          <span class="tl-tag">Meta ads live</span>
+          <span class="tl-tag">SEO on-page fixes</span>
+          <span class="tl-tag">Influencer outreach</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-week">Week 3</div>
+        <div class="tl-title">Full Campaign Live</div>
+        <div class="tl-tags">
+          <span class="tl-tag">All ads running</span>
+          <span class="tl-tag">Reels publishing</span>
+          <span class="tl-tag">Google ads live</span>
+          <span class="tl-tag">Influencer content goes live</span>
+          <span class="tl-tag">Blog posts published</span>
+          <span class="tl-tag">GMB active</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-week">Week 4</div>
+        <div class="tl-title">Optimization & Reporting</div>
+        <div class="tl-tags">
+          <span class="tl-tag">Ad performance analysis</span>
+          <span class="tl-tag">A/B test results</span>
+          <span class="tl-tag">Audience refinement</span>
+          <span class="tl-tag">Monthly report</span>
+          <span class="tl-tag">Strategy call</span>
+          <span class="tl-tag">Month 2 planning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERABLES -->
+<section class="deliverables">
+  <div class="container">
+    <p class="section-label">What You Get</p>
+    <h2 class="section-title">Complete Deliverables</h2>
+    <div class="gold-divider"></div>
+    <div class="del-grid">
+      <div class="del-card">
+        <div class="del-icon">🎬</div>
+        <h3>Professional Videos</h3>
+        <p>Reels, Shorts, Brand Videos — fully edited with music & captions</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">🤳</div>
+        <h3>Influencer Collabs</h3>
+        <p>Verified spiritual/lifestyle influencers for authentic brand promotion</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">📣</div>
+        <h3>Meta Ads</h3>
+        <p>Facebook + Instagram campaigns — awareness, conversion & retargeting</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">🔍</div>
+        <h3>Google Ads</h3>
+        <p>Search + Shopping ads targeting high-intent buyers</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">📍</div>
+        <h3>GMB Optimization</h3>
+        <p>Google My Business complete setup — reviews, posts, local SEO</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">🌐</div>
+        <h3>SEO</h3>
+        <p>On-page + technical + blogs + backlinks for organic Google ranking</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">📱</div>
+        <h3>Social Media</h3>
+        <p>Full Instagram, Facebook, YouTube content management</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">📧</div>
+        <h3>Email + WhatsApp</h3>
+        <p>Automated email flows + WhatsApp broadcast campaigns</p>
+      </div>
+      <div class="del-card">
+        <div class="del-icon">📊</div>
+        <h3>Reports & Analytics</h3>
+        <p>Detailed monthly reporting with insights and next steps</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KPIs -->
+<section class="kpi-section" id="kpi">
+  <div class="container">
+    <p class="section-label">Expected Results</p>
+    <h2 class="section-title">Month 3 Tak Expected KPIs</h2>
+    <div class="gold-divider" style="background:linear-gradient(90deg,#C9963A,#E8C575);"></div>
+    <p class="section-desc">Consistent execution ke baad expected outcomes — actual results scale aur ad budget ke saath badhengi.</p>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-num">3×</div>
+        <div class="kpi-label">Instagram Organic Reach Growth</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">2.5×</div>
+        <div class="kpi-label">Website Traffic Increase</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">40%</div>
+        <div class="kpi-label">Drop in Cost Per Acquisition</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">Top 3</div>
+        <div class="kpi-label">Google Ranking for Target Keywords</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">4–6×</div>
+        <div class="kpi-label">ROAS on Meta Ads (Gold Package)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">500+</div>
+        <div class="kpi-label">New Followers / Month</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section">
+  <div class="container">
+    <p class="section-label">Tech Stack</p>
+    <h2 class="section-title">Tools & Platforms Used</h2>
+    <div class="gold-divider"></div>
+    <div class="tools-grid">
+      <div class="tool-chip"><span>📘</span> Meta Ads Manager</div>
+      <div class="tool-chip"><span>🔍</span> Google Ads</div>
+      <div class="tool-chip"><span>📍</span> Google My Business</div>
+      <div class="tool-chip"><span>📊</span> Google Analytics 4</div>
+      <div class="tool-chip"><span>🛍️</span> Shopify</div>
+      <div class="tool-chip"><span>📧</span> Klaviyo</div>
+      <div class="tool-chip"><span>💬</span> WhatsApp Business</div>
+      <div class="tool-chip"><span>🎨</span> Canva Pro</div>
+      <div class="tool-chip"><span>✂️</span> CapCut / Premiere</div>
+      <div class="tool-chip"><span>🔎</span> SEMrush / Ahrefs</div>
+      <div class="tool-chip"><span>📅</span> Later / Buffer</div>
+      <div class="tool-chip"><span>🎯</span> Meta Pixel</div>
+      <div class="tool-chip"><span>📺</span> YouTube Studio</div>
+      <div class="tool-chip"><span>🤝</span> Collabstr</div>
+      <div class="tool-chip"><span>📋</span> Notion (Reporting)</div>
+      <div class="tool-chip"><span>🖼️</span> Adobe Express</div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section style="background: linear-gradient(135deg, var(--deep) 0%, #2C1800 100%); padding: 80px 24px;">
+  <div class="container">
+    <p class="section-label" style="color: var(--gold-light);">Side-by-Side Comparison</p>
+    <h2 class="section-title" style="color: #fff;">Kya Milega Kismein?</h2>
+    <div class="gold-divider" style="background: linear-gradient(90deg, #C9963A, #E8C575);"></div>
+    <p class="section-desc" style="color: rgba(255,255,255,0.55);">Dono packages ka ek ek feature compare karein — choose karein jo aapke brand ke liye sahi ho.</p>
+
+    <!-- Category-wise comparison cards -->
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+
+      <!-- Row -->
+      <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.3);">
+        <!-- Header -->
+        <div style="background: rgba(255,255,255,0.05); padding: 16px 20px; display: flex; align-items: center; border-right: 1px solid rgba(255,255,255,0.06);">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold);">Feature</span>
+        </div>
+        <div style="background: linear-gradient(135deg, #6B1B1B, #9B2A2A); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.1);">
+          <div style="font-size: 10px; font-weight: 700; letter-spacing: 2px; color: rgba(255,255,255,0.6); text-transform: uppercase; margin-bottom: 4px;">Silver</div>
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: #fff;">₹25,000</div>
+        </div>
+        <div style="background: linear-gradient(135deg, #1A2C50, #2A4A7A); padding: 16px 20px; text-align: center;">
+          <div style="font-size: 10px; font-weight: 700; letter-spacing: 2px; color: var(--gold-light); text-transform: uppercase; margin-bottom: 4px;">Gold ✦</div>
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: #fff;">₹45,000</div>
+        </div>
+      </div>
+
+      <!-- VIDEO -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">🎬</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Video Production</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Professional Videos</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13.5px; font-weight: 600;">4 Videos</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13.5px; font-weight: 600;">8+ Videos</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Brand Story Video</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 60–90 sec</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Scriptwriting + Voiceover</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13px;">Basic</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13px; font-weight: 600;">Full + Motion Graphics</div>
+        </div>
+      </div>
+
+      <!-- CREATIVE / SMM -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">🎨</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Creative & Social Media</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Social Media Posts/month</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13.5px; font-weight: 600;">12 Posts</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13.5px; font-weight: 600;">30+ Posts</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Festival Creatives</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13.5px; font-weight: 600;">4</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13.5px; font-weight: 600;">8</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Platforms Managed</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 12.5px;">Instagram + Facebook</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 12.5px; font-weight: 600;">Insta + FB + YouTube</div>
+        </div>
+      </div>
+
+      <!-- INFLUENCER -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">🌟</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Influencer Collaboration</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Micro Influencers (10K–100K)</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 2 Influencers</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Mid Influencer (100K–500K)</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 1 Influencer</div>
+        </div>
+      </div>
+
+      <!-- ADS -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">📣</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Paid Advertising</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Meta Ad Campaigns</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13.5px; font-weight: 600;">2 Campaigns</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13.5px; font-weight: 600;">4 Campaigns</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Google Search + Shopping Ads</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Included</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Dynamic Product Ads (Shopify)</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Catalog Sync</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">A/B Testing Creatives</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Included</div>
+        </div>
+      </div>
+
+      <!-- SEO + GOOGLE -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">🔍</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">SEO & Google Presence</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Full SEO (On-page + Technical)</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Complete</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">SEO Blog Posts</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 4/month</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Google My Business (GMB)</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Full Setup</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Backlink Building</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 10 links/month</div>
+        </div>
+      </div>
+
+      <!-- EMAIL + WHATSAPP -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">📧</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Email & WhatsApp</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Email Marketing (Klaviyo)</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ 2 campaigns/mo</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">WhatsApp Broadcast</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: var(--gold); font-size: 12.5px; font-weight: 600;">Basic Templates</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Full Campaigns</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Abandoned Cart Sequence</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Automated</div>
+        </div>
+      </div>
+
+      <!-- REPORTING -->
+      <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.25);">
+        <div style="background: rgba(201,150,58,0.12); border-bottom: 1px solid rgba(201,150,58,0.2); padding: 12px 20px; display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 16px;">📊</span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);">Reporting & Strategy</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Monthly Report</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13px;">✓ Basic</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13px; font-weight: 600;">✓ Detailed + Dashboard</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.02); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Strategy Calls / month</div>
+          <div style="background: rgba(139,58,58,0.05); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #fff; font-size: 13.5px; font-weight: 600;">1 Call</div>
+          <div style="background: rgba(26,58,92,0.1); padding: 16px 20px; text-align: center; color: var(--gold-light); font-size: 13.5px; font-weight: 600;">2 Calls</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.04);">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px 20px; border-right: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.8); font-size: 13.5px;">Custom Analytics Dashboard</div>
+          <div style="background: rgba(139,58,58,0.08); padding: 16px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); color: #666; font-size: 18px;">✗</div>
+          <div style="background: rgba(26,58,92,0.15); padding: 16px 20px; text-align: center; color: #5fca5f; font-size: 13.5px; font-weight: 600;">✓ Meta+Google+Shopify</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="container">
+    <p class="section-label">Service Packages</p>
+    <h2 class="section-title">2 Packages — Apna Choose Karo</h2>
+    <div class="gold-divider"></div>
+    <div class="packages-grid">
+
+      <!-- PACKAGE 1 — ₹25K -->
+      <div class="pkg-card silver">
+        <div class="pkg-header">
+          <div class="pkg-tag">Starter Growth</div>
+          <div class="pkg-name">Silver Package</div>
+          <div class="pkg-tagline">Videos + Posters + SMM + Meta Ads</div>
+        </div>
+        <div class="pkg-body">
+
+          <div class="pkg-section-title">🎬 Video Production</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>4 Professional Short-Form Videos (Reels/Shorts) — Product showcase, benefits-based storytelling</li>
+            <li><span class="check">✓</span>2 Story-format videos (15 sec) — product highlight + offer</li>
+            <li><span class="check">✓</span>Basic scriptwriting + voiceover (Hindi/English mix)</li>
+            <li><span class="check">✓</span>Professional editing with brand colors, music, captions</li>
+          </ul>
+
+          <div class="pkg-section-title">🎨 Creative / Poster Design</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>12 Social Media Posts (Feed + Story) — Products, offers, festivals, quotes</li>
+            <li><span class="check">✓</span>4 Festival/Occasion posts (Navratri, Diwali, etc.)</li>
+            <li><span class="check">✓</span>WhatsApp Broadcast Image Templates (4 nos.)</li>
+          </ul>
+
+          <div class="pkg-section-title">📱 SMM — Social Media Management</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Instagram + Facebook management (20 posts/month)</li>
+            <li><span class="check">✓</span>Content calendar planning</li>
+            <li><span class="check">✓</span>Hashtag research & strategy</li>
+            <li><span class="check">✓</span>Comment/DM response management</li>
+            <li><span class="check">✓</span>Reels scheduling & optimization</li>
+          </ul>
+
+          <div class="pkg-section-title">📣 Meta Ads (Facebook + Instagram)</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>2 Active ad campaigns (Awareness + Conversion)</li>
+            <li><span class="check">✓</span>Audience targeting — spiritual, astrology, wellness niche</li>
+            <li><span class="check">✓</span>Ad copy writing + creative design</li>
+            <li><span class="check">✓</span>Pixel setup & event tracking</li>
+            <li><span class="check">✓</span>Monthly performance report</li>
+            <li><span class="check">✓</span>Ad spend management (client pays ad budget separately)</li>
+          </ul>
+
+          <div class="pkg-section-title">📊 Basic Analytics</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Monthly report — reach, engagement, sales from ads</li>
+            <li><span class="check">✓</span>WhatsApp strategy consultation (1 call/month)</li>
+          </ul>
+
+          <div style="border-top: 2px solid rgba(139,58,58,0.15); margin: 24px 0 20px; padding-top: 22px; text-align: center;">
+            <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #8B3A3A; text-transform: uppercase; margin-bottom: 8px;">Package Investment</div>
+            <div style="font-family:'Cormorant Garamond',serif; font-size: 52px; font-weight: 700; color: var(--deep); line-height:1;">₹25,000 <span style="font-size:18px; font-weight:400; color:var(--mid);">/ month</span></div>
+          </div>
+
+          <a href="#" class="pkg-cta">Silver Package Choose Karo →</a>
+        </div>
+      </div>
+
+      <!-- PACKAGE 2 — ₹45K -->
+      <div class="pkg-card gold">
+        <div class="pkg-header">
+          <div class="pkg-tag">⚡ Most Popular</div>
+          <div class="pkg-badge">BEST VALUE</div>
+          <div class="pkg-name">Gold Package</div>
+          <div class="pkg-tagline">Full-Stack Marketing — Influencers + SEO + Google + GMB + Everything</div>
+        </div>
+        <div class="pkg-body">
+
+          <div class="pkg-section-title">🎬 Premium Video Production</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>8 Professional Videos — Reels + Long-form + YouTube Shorts</li>
+            <li><span class="check">✓</span>4 Story videos (product + testimonial format)</li>
+            <li><span class="check">✓</span>1 Brand story video (60-90 sec) — brand identity video</li>
+            <li><span class="check">✓</span>Full scriptwriting, voiceover, motion graphics, subtitles</li>
+          </ul>
+
+          <div class="pkg-section-title">🌟 Influencer Collaboration</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>2 Micro-Influencer Collabs (10K–100K followers) — Spiritual/Lifestyle niche</li>
+            <li><span class="check">✓</span>1 Mid-Influencer (100K–500K) — for brand reach</li>
+            <li><span class="check">✓</span>Influencer research, outreach & negotiation</li>
+            <li><span class="check">✓</span>Brief creation + content approval</li>
+            <li><span class="check">✓</span>Deliverables: 1 Reel + 2 Stories per influencer</li>
+            <li><span class="check">✓</span>Performance tracking (views, traffic, sales)</li>
+          </ul>
+
+          <div class="pkg-section-title">🎨 Full Creative Package</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>24 Social Media Posts (Feed + Story + Carousel)</li>
+            <li><span class="check">✓</span>8 Festival / Occasion creatives</li>
+            <li><span class="check">✓</span>WhatsApp + Email templates (8 nos.)</li>
+            <li><span class="check">✓</span>Ad banner creatives (various sizes)</li>
+          </ul>
+
+          <div class="pkg-section-title">📱 Full SMM Management</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Instagram + Facebook + YouTube management</li>
+            <li><span class="check">✓</span>30+ posts/month across all platforms</li>
+            <li><span class="check">✓</span>Community management + DM handling</li>
+            <li><span class="check">✓</span>Story polls, Q&A, engagement tactics</li>
+          </ul>
+
+          <div class="pkg-section-title">📣 Meta Ads — Advanced</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>4 Active campaigns (Awareness + Traffic + Conversion + Retargeting)</li>
+            <li><span class="check">✓</span>Lookalike audience creation</li>
+            <li><span class="check">✓</span>A/B testing of creatives & copy</li>
+            <li><span class="check">✓</span>Dynamic product ads setup</li>
+            <li><span class="check">✓</span>Catalog integration with Shopify</li>
+          </ul>
+
+          <div class="pkg-section-title">🔍 SEO — Search Engine Optimization</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Full website SEO audit & fixes</li>
+            <li><span class="check">✓</span>Keyword research (100+ keywords)</li>
+            <li><span class="check">✓</span>On-page SEO — meta tags, product descriptions, H-tags</li>
+            <li><span class="check">✓</span>4 SEO blog posts (1000+ words each)</li>
+            <li><span class="check">✓</span>Technical SEO — speed, mobile, schema markup</li>
+            <li><span class="check">✓</span>Backlink building (10 quality links/month)</li>
+          </ul>
+
+          <div class="pkg-section-title">📍 Google Ads</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Google Search Ads — branded + product keywords</li>
+            <li><span class="check">✓</span>Google Shopping Ads (Shopify product feed)</li>
+            <li><span class="check">✓</span>YouTube Pre-roll Ads setup</li>
+            <li><span class="check">✓</span>Conversion tracking setup</li>
+            <li><span class="check">✓</span>Monthly Google Ads report</li>
+          </ul>
+
+          <div class="pkg-section-title">📍 Google My Business (GMB)</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>GMB profile complete setup & optimization</li>
+            <li><span class="check">✓</span>Product/service listings on GMB</li>
+            <li><span class="check">✓</span>Weekly GMB posts (4/month)</li>
+            <li><span class="check">✓</span>Review management & response strategy</li>
+            <li><span class="check">✓</span>Local SEO optimization</li>
+          </ul>
+
+          <div class="pkg-section-title">📧 Email & WhatsApp Marketing</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Email marketing setup (Klaviyo/Mailchimp)</li>
+            <li><span class="check">✓</span>2 Email campaigns/month</li>
+            <li><span class="check">✓</span>Abandoned cart email sequence</li>
+            <li><span class="check">✓</span>WhatsApp broadcast setup (2 campaigns/month)</li>
+          </ul>
+
+          <div class="pkg-section-title">📊 Analytics & Reporting</div>
+          <ul class="pkg-list">
+            <li><span class="check">✓</span>Bi-weekly detailed reports</li>
+            <li><span class="check">✓</span>Google Analytics 4 setup</li>
+            <li><span class="check">✓</span>Custom dashboard (Meta + Google + Shopify)</li>
+            <li><span class="check">✓</span>2 Strategy calls/month with team</li>
+          </ul>
+
+          <div style="border-top: 2px solid rgba(26,58,92,0.15); margin: 24px 0 20px; padding-top: 22px; text-align: center;">
+            <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: var(--pkg2); text-transform: uppercase; margin-bottom: 8px;">Package Investment</div>
+            <div style="font-family:'Cormorant Garamond',serif; font-size: 52px; font-weight: 700; color: var(--deep); line-height:1;">₹45,000 <span style="font-size:18px; font-weight:400; color:var(--mid);">/ month</span></div>
+          </div>
+
+          <a href="#" class="pkg-cta">Gold Package Choose Karo →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div style="font-family:'Cormorant Garamond',serif; font-size:28px; color:#C9963A; margin-bottom:16px;">✦ SiddhiDivine</div>
+  <p>Prepared exclusively for <strong>SiddhiDivine.in</strong> — Authentic Spiritual Jewellery</p>
+  <p style="margin-top:8px;">Rudraksha · Crystals · Gemstones · Yantras · Karungali</p>
+  <p style="margin-top:20px; font-size:12px;">© 2025 Marketing Plan Document · Confidential</p>
+  <p style="margin-top:4px; font-size:12px;">Note: Ad budget (Meta + Google) client ke taraf se alag diya jayega. Package mein sirf management fees shamil hain.</p>
+</footer>
+
+</body>
+</html>
